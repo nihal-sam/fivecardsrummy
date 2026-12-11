@@ -1,0 +1,8 @@
+{
+  "name": "Five Card Rummy",
+  "description": "Scorekeeper and match tracker for 5 Cards and Rummy card games with animated leaderboard, audio effects, and voice announcements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

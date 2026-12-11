@@ -1,0 +1,6 @@
+{
+  "summary": "Implementation plan to upgrade the 5 Cards mode to a Firebase Firestore backend with silent startup Credential Manager authentication, device ID tagging, real-time match persistence across New Game / In Progress / Finished / Scoreboard / Leaderboard flows, while keeping Rummy local and untouched.",
+  "updatedAt": "2026-12-10T12:49:10.115867546Z",
+  "requestFeedback": true,
+  "userFacing": true
+}

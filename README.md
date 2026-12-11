@@ -1,16 +1,14 @@
-# fivecardsrummy
+# Five Card Rummy
 
-A new Flutter project.
+Native Android (Kotlin + Jetpack Compose) scorekeeper and match tracker for **5 Cards** and **Rummy** card games.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **Animated Splash & Audio**: 3D flipping Ace of Hearts / Joker card animation with intro theme audio.
+- **5 Cards & Rummy Rooms**: Dedicated tabs with fanned animated card hands, match setup (target/elimination score), and persistent in-progress & finished match history.
+- **Live Match Scoreboard**:
+  - Support for up to 10 players (5 Cards) and 5 players (Rummy), including mid-game player addition with automatic average-point calculation.
+  - Round-by-round score grid (expanding in multiples of 5), **Show** (`S`), **Wrong Show** (`WS`), customizable wrong-show penalty points, **Undo Last Show**, and elimination threshold warnings.
+  - Animated **Scoreboard** modal with live score counting and rank reordering, plus built-in **Text-to-Speech** scoreboard readout.
+  - Automatic winner detection, 360-degree confetti celebration, and customizable victory audio tracks.
+- **Settings & Leaderboard**: Selectable victory audio previews and Top 5 Most Wins leaderboards for both Rummy and 5 Cards.

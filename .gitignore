@@ -1,6 +1,7 @@
 # Miscellaneous
 *.class
 *.log
+*-debug.log
 *.pyc
 *.swp
 .DS_Store
@@ -43,3 +44,17 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Local environment secrets
+.env
+local.properties
+.gradle/
+app/build/
+build/
+*.keystore
+*.jks
+*.apk
+*.aab
+backend/__pycache__/
+
+
